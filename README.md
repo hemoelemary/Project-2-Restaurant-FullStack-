@@ -6,3 +6,7 @@ js
 bootrstrap
 flask
 flask_sqlalchemy
+<h1>Pictures</h1>
+<img src='hamodaburger.png'>
+<img src='hamodaburger2.png'>
+<img src='hamodaburger3.png'>
